@@ -1,6 +1,6 @@
 <p align="center">
 <a href="https://github.com/devanshisoni123"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Devanshi&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Frontend%20Developer%20%C2%B7%20MCA%20Student&descSize=24&descAlignY=64" width="100%" alt="Devanshi, Frontend Developer" /></a>
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+things+for+the+web.;%3E+learning+something+new+every+day.;%3E+aiming+for+Japan+in+2028." width="100%" alt="Typing lines" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+things+for+the+web.;%3E+learning+something+new+every+day.;%3E+open+to+freelance+work." width="100%" alt="Typing lines" />
 </p>
 
 <p align="center">
@@ -10,8 +10,8 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/MCA-Semester_1-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-<img src="https://img.shields.io/badge/3-web_projects-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-<img src="https://img.shields.io/badge/2028-MEXT_goal-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+<img src="https://img.shields.io/badge/2-web_projects-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
+<img src="https://img.shields.io/badge/Open_to-Work-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
 </p>
 
 ## 🧬 about
@@ -23,19 +23,8 @@ me = {
     "degree": "MCA (pursuing) at RBIMS, B.Com",
     "learning": "React JS",
     "interest": "AI-driven narrative design",
-    "goal": "MEXT PhD scholarship in Japan, 2028",
 }
 ```
-
-<details>
-<summary><b>🌱 how I got here. click for the short version</b></summary>
-<br />
-<table>
-<tr><td><b>Now</b></td><td>MCA Semester 1 at RBIMS, building projects alongside my coursework</td></tr>
-<tr><td><b>2027</b></td><td>Planning to apply for a METI internship in Japan</td></tr>
-<tr><td><b>2028</b></td><td>Planning to apply for a MEXT PhD scholarship in Japan</td></tr>
-</table>
-</details>
 
 ## 💼 experience
 
@@ -59,19 +48,13 @@ me = {
 </td>
 <td width="50%" valign="top">
 <h3>🌸 Nagomi</h3>
-<sub><b>japanese learning platform</b></sub>
+<sub><b>language learning platform</b></sub>
 <p>A platform for learning Japanese. The frontend is complete and the backend is in progress.</p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>👗 RE:WEAR</h3>
-<sub><b>college project</b></sub>
-<p>A thrift store frontend built for a PHP admin project.</p>
-<p><code>HTML</code> <code>CSS</code> <code>PHP</code></p>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3>📂 <a href="https://github.com/devanshisoni123?tab=repositories">More Work</a></h3>
 <sub><b>everything else</b></sub>
 <p>More projects live here.</p>
